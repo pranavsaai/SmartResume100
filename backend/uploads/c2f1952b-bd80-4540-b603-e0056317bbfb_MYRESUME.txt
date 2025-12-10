@@ -1,0 +1,26 @@
+Kuchipudi Pranav Sai
+pkuchipu2@gitam.in | +91 7981922455https://github.com/pranavsaai |
+https://www.linkedin.com/in/pranav-
+sai-4343ab248
+Education
+Degree Institute CGPA/% Year
+B.Tech in Computer Science and Engineering GITAM University, Visakhapatnam 8.08 (Up to 6th Semester) 2022–2026
+Intermediate (MPC) Narayana Junior College, Kanuru 89% 2020–2022
+Secondary School (CBSE) Sri Chaitanya CO-IPL, Kanuru 96% 2019–2020
+Experience
+•Security Analyst Intern, Andhra Pradesh Technology Services (APTS), Govt. of India (May 2023 - July 2023) : Developed web
+applications using HTML, CSS, JavaScript, React, Node.js, and MySQL, ensuring robust functionality and user experience. Conducted
+vulnerability assessments using Burp Suite, SQLMap (Kali Linux tool) to identify and mitigate security risks. Monitored security
+systems, identified potential threats, and implemented firewalls and intrusion prevention measures to enhance system security.
+•Research Intern, Indian Institute of Technology Jammu (May 2025 - July 2025) : Contributed to a transportation auditing project,
+performing data analysis and supporting decision-making processes. Collaborated with engineers to explore frameworks, enhancing
+technical adaptability and gaining insights into real-world applications.
+Projects
+•Transportation Auditing System : Designed a comprehensive platform using MEAN Stack, MongoDB, JWT, and Ionic to streamline
+auditing workflows among clients, auditors, and contractors. Enabled real-time data collection, transparent workflows, and a centralized
+dashboard for improved decision-making and operational transparency.
+•URL Scanner for Malicious Content : Built a web-based URL scanner using Python, Flask, and machine learning libraries to analyze
+URLs and determine if they are malicious or safe. Integrated external APIs for threat intelligence and implemented features for real-time
+scanning and user feedback, enhancing cybersecurity awareness.
+Technical Skills
+•Programming Languages : Proficient in Py
