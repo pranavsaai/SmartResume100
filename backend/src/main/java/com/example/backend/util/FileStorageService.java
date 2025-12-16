@@ -48,4 +48,8 @@ public class FileStorageService {
         Path p = load(filename);
         return Files.readString(p);
     }
+    public void saveText(String filename, String text) throws IOException {
+    Path path = load(filename);
+    Files.writeString(path, text, StandardOpenOption.CREATE, StandardOpenOption.TRUNCATE_EXISTING);
+}
 }

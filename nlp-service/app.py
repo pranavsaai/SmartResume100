@@ -91,11 +91,18 @@ async def parse_resume(file: UploadFile = File(...)):
 
 @app.post("/score")
 async def score(req: ScoreRequest):
-    if not req.resume_text:
+    if not req.resume_text or not req.resume_text.strip():
         raise HTTPException(status_code=400, detail="resume_text required")
+    
+    jd = req.job_description or ""
     if ST_MODEL is not None:
-        return semantic_score(req.resume_text, req.job_description)
-    return simple_score(req.resume_text, req.job_description)
+        result = semantic_score(req.resume_text, jd)
+    else:
+        result = simple_score(req.resume_text, jd)
+        result["semantic_score"] = None
+        result["blended_score"] = result["score"]
+    
+    return result
 
 @app.get("/health")
 def health():

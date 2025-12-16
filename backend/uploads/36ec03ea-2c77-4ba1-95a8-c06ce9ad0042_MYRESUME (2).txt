@@ -1,0 +1,29 @@
+Kuchipudi Pranav Sai
+pkuchipu2@gitam.in | +91 7981922455 github.com/pranavsaai
+linkedin.com/in/pranav-sai-4343ab248
+Professional Summary
+Computer Science undergraduate with hands-on experience in web application security, full-stack development, and research-driven system
+design. Proficient in MEAN stack development, penetration testing using industry tools, and building transparent, real-world applications
+for government and academic environments.
+Education
+Degree Institute CGPA/% Year
+B.Tech in Computer Science and Engineering GITAM University, Visakhapatnam 8.08 (up to 6th semester) 2022–2026
+Intermediate (MPC) Narayana Junior College, Kanuru 89% 2020–2022
+Secondary School (CBSE) Sri Chaitanya CO-IPL, Kanuru 96% 2019–2020
+Experience
+•Security Analyst Intern, Andhra Pradesh Technology Services (APTS), Govt. of India (May 2023 – July 2023) :
+–Improved the security posture of government web applications by identifying and addressing critical vulnerabilities.
+–Conducted hands-on web application security testing using Burp Suite and SQLMap on Kali Linux, analyzing HTTP traffic and testing
+for SQL injection, XSS, and authentication flaws.
+•Research Intern, Indian Institute of Technology Jammu (May 2025 – July 2025) :
+–Developed a transparent transportation auditing system to enhance accountability between clients, auditors, and contractors.
+–Built a full-stack application using the MEAN stack, implementing REST APIs with NodeJS and ExpressJS, managing audit data in
+MongoDB, and aligning system design with real-world auditing workflows.
+Projects
+•Transportation Auditing System (GitHub) :
+–Developed a web and mobile-based auditing platform to improve transparency and accountability between clients, auditors, and
+contractors.
+–Built a full-stack application using the MEAN stack and Ionic, implemented REST APIs with NodeJS and ExpressJS, secured access
+using JWT, and stored audit data in MongoDB.
+•URL Scanner for Malicious Content (GitHub) :
+–Created a security-focused web
