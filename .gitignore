@@ -1,0 +1,39 @@
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Java
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# Python
+nlp-service/__pycache__/
+nlp-service/venv/
+nlp-service/.venv/
+nlp-service/*.pyc
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Uploads (from your backend)
+uploads/
+
+# Python virtual environment
+venv/
+nlp-service/venv/
+
+# Python cache
+__pycache__/
+*.pyc
